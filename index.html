@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17172b">
+    <meta name="description" content="A little adventure, made just for you.">
+    <title>A Little Elsewhere</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./config.js" defer></script>
+    <script src="./chess.js" defer></script>
+    <script src="./sudoku.js" defer></script>
+    <script src="./image-puzzle.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient--one" aria-hidden="true"></div>
+    <div class="ambient ambient--two" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Restart from the beginning">
+          <span class="wordmark__symbol" aria-hidden="true">✳</span>
+          <span id="site-title">A Little Elsewhere</span>
+        </a>
+        <div class="topbar__right">
+          <div class="progress-label" id="progress-label" aria-live="polite"></div>
+          <button class="restart-button" id="restart-button" type="button" aria-label="Restart adventure" title="Start over">↺</button>
+        </div>
+      </header>
+
+      <div class="progress-track" aria-hidden="true"><div class="progress-track__fill" id="progress-fill"></div></div>
+      <section class="stage" id="stage" aria-live="polite" aria-atomic="true"></section>
+      <footer class="footer">
+        <span>made with a suspicious amount of affection</span>
+        <span>✦</span>
+      </footer>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
