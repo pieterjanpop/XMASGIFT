@@ -72,7 +72,7 @@ window.ADVENTURE_CONFIG = {
         },
         {
           question: "If one of us says “just one more episode,” this usually means…",
-          answers: ["One episode. Obviously.", "We should probably make tea", "I'm going to bed and you can deal with it"],
+          answers: ["One episode. Obviously.", "We should probably make tea", "You're going to bed and I can deal with it"],
           correct: 2
         },
         {
@@ -105,12 +105,12 @@ window.ADVENTURE_CONFIG = {
       eyebrow: "Chapter three · a small matter of finding things",
       title: "The case of the missing stars",
       description: "Four tiny stars have wandered off around this note. Tap each one to bring the constellation back together.",
-      success: "All accounted for. The stars say they were looking for you."
+      success: "All accounted for!"
     },
     imagePuzzle: {
       type: "imagePuzzle",
       eyebrow: "A little interlude · a picture in pieces",
-      title: "Piece by Piece ❤️",
+      title: "Piece by Piece 🧩",
       description: "Some things are better when all the pieces come together.",
       instructions: "Put the picture back together to unlock your next challenge.",
       image: "assets/images/puzzle.svg",
@@ -118,7 +118,7 @@ window.ADVENTURE_CONFIG = {
       columns: 4,
       showPreview: true,
       enableHints: true,
-      success: "Some things just fit perfectly together. ❤️",
+      success: "Some things just fit perfectly together.",
       nextChallenge: "Ready for another challenge?",
       continueButton: "Next Challenge 🧩"
     },
